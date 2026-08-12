@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap"
+    rel="stylesheet"
+  >
+  <title>Frontend Mentor | Recipe page</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      background-color: hsl(30, 54%, 90%);
+      color: hsl(30, 10%, 34%);
+      font-family: "Outfit", sans-serif;
+      font-size: 16px;
+    }
+    main{
+      display: flex;
+      justify-content: center;
+      padding: 5rem 1rem;
+    }
+    article{
+      background-color: hsl(0, 0%, 100%);      
+      width: 100%; 
+      max-width: 46rem;
+      border-radius: 1rem;
+    }
+    img{
+      width: 100%;
+      height: auto;
+      padding: 1rem 1rem 0 ;
+      border-radius: 1.5rem;
+      display: block;
+    }
+    .content{
+      padding: 2rem;
+    }
+    ul, ol {
+      list-style-position: outside;
+      padding-left: 1.5rem;
+      line-height: 2rem;
+      
+    }
+    ol li{
+      padding-left: 1rem;
+    }
+    ul li{
+      padding-left: 1rem;
+    }
+    h1,
+    h2 {
+      font-family: "Young Serif", serif;
+      font-weight: 400;
+    }
+    h1{
+      color: hsl(24, 5%, 18%);
+      font-size: 2.5rem;
+    }
+    h2{
+      color: hsl(14, 45%, 36%);
+      font-size: 1.75rem;
+    }
+    .FirstP{
+      padding: 1rem 0 1rem 0;
+      font-size: 17px;
+    }
+    hr{
+      border-color: hsl(30, 18%, 87%);
+    }
+    .PrepTime{
+      background-color: hsl(330, 100%, 98%);
+      padding: 2rem;
+    }
+    .PrepHeading{
+      font-family: "Outfit", sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: hsl(332, 51%, 32%);
+    }
+    .Ingredients{
+      padding: 2rem 0 2rem 0;
+    }
+    ul li::marker {
+      font-size: 0.7em;
+    }
+    ol li::marker {
+      color: hsl(14, 45%, 36%);
+      font-weight: 700;
+      font-size: 1rem;
+      font-family: "Outfit", sans-serif;
+    }
+    .Instructions{
+      margin: 2rem 0;
+    }
+    table{
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th,td{
+      text-align: start;
+      padding: 0.75rem 0;
+    }
+    td{
+      text-align: left;
+      color: hsl(14, 45%, 36%);
+      font-weight: 700;
+      padding-left: 2rem;
+    }
+    tr {
+      border-bottom: 1px solid hsl(30, 18%, 87%);
+    } 
+    th{
+      text-align: left;
+      color: hsl(30, 10%, 34%);
+      font-weight: 400;
+    }
+    tr:last-child {
+      border-bottom: none;
+    }
+    .Nutrition{
+      padding: 2rem 0 ;
+    }
+    .Nutrition p{
+      margin: 1rem 0 ;
+    }
+    @media (max-width: 48rem) {
+      body {
+        background-color: hsl(0, 0%, 100%);
+      }
+
+      main {
+        padding: 0;
+      }
+
+      article {
+        max-width: none;
+        border-radius: 0;
+      }
+      img {
+        padding: 0;
+        border-radius: 0;
+      }
+      .content{
+        padding: 2rem 1.5rem;
+      }
+      .PrepTime{
+        padding: 1.5rem;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <img src="./assets/images/image-omelette.jpeg" alt="Omelette">
+      <div class="content">
+        <h1>Simple Omelette Recipe</h1>
+        <p class="FirstP">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
+      
+      
+        <section class="PrepTime"> 
+          <h2 class="PrepHeading">Preparation time</h2>
+          <ul>
+            <li><strong>Total</strong>: Approximately 10 minutes</li>
+            <li><strong>Preparation</strong>: 5 minutes</li>
+            <li><strong>Cooking</strong>: 5 minutes</li>
+          </ul>
+        </section>
+        
+        <section class="Ingredients">
+          <h2>Ingredients</h2>
+          <ul>
+            <li>2-3 large eggs</li>
+            <li>Salt, to taste</li>
+            <li>Pepper, to taste</li>
+            <li>1 tablespoon of butter or oil</li>
+            <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+          </ul>
+        </section>
+        <hr>
+        
+        <section class="Instructions"> 
+          <h2>Instructions</h2>
+          <ol>
+            <li><strong>Beat the eggs:</strong> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
+            <li><strong>Heat the pan:</strong> Place a non-stick frying pan over medium heat and add butter or oil.</li>
+            <li><strong>Cook the omelette:</strong> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li>
+            <li><strong>Add fillings (optional):</strong> When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
+            <li><strong>Fold and serve:</strong> As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</li>
+            <li><strong>Enjoy:</strong> Serve hot, with additional salt and pepper if needed.</li>
+          </ol>
+        </section>
+        <hr>
+
+        <section class="Nutrition">
+          <h2>Nutrition</h2>
+          <p>The table below shows nutritional values per serving without the additional fillings.</p>
+          <table>
+            <tbody>
+              <tr>
+                <th scope="row">Calories</th>
+                <td>277kcal</td>
+              </tr>
+              <tr>
+                <th scope="row">Carbs</th>
+                <td>0g</td>
+              </tr>
+              <tr>
+                <th scope="row">Protein</th>
+                <td>20g</td>
+              </tr>
+              <tr>
+                <th scope="row">Fat</th>
+                <td>22g</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  
+  
+  
+</body>
+</html>
